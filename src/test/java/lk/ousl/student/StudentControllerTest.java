@@ -33,4 +33,11 @@ class StudentControllerTest {
         controller.delete(1L);
         verify(repo).delete(s);
     }
+            @Test
+    void studentGetters() {
+        Student s = new Student();
+        s.setEmail("a@x.lk");
+        assertEquals("a@x.lk", s.getEmail());
+        assertNull(s.getId());
+    }
 }
